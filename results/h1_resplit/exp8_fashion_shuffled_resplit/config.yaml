@@ -1,0 +1,42 @@
+dataset:
+  classes:
+  - 0
+  - 6
+  n_components: 8
+  n_test: 1000
+  n_train: 1000
+  name: fashion
+  shuffle_components: true
+grid:
+  n_layers:
+  - 1
+  - 2
+model:
+  batch_size: 64
+  convergence_interval: 100
+  kind: shallow
+  learning_rate: 0.05
+  max_steps: 1500
+  n_qubits: 8
+  observable: local
+  reupload: false
+name: exp8_fashion_shuffled_resplit
+orderings:
+- heuristic
+- default
+- reversed
+- random
+- cone_reversed
+- cone_random
+resplit: true
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
