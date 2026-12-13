@@ -1,0 +1,37 @@
+dataset:
+  dataset: diabetes
+  name: openml
+  version: 1
+grid:
+  n_layers:
+  - 1
+  - 2
+model:
+  batch_size: 64
+  convergence_interval: 100
+  kind: shallow
+  learning_rate: 0.05
+  max_steps: 1500
+  n_qubits: 8
+  observable: local
+  reupload: false
+name: exp8_diabetes_resplit
+orderings:
+- heuristic
+- default
+- reversed
+- random
+- cone_reversed
+- cone_random
+resplit: true
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
